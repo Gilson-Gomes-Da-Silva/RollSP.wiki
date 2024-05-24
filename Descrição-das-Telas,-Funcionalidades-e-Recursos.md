@@ -10,7 +10,7 @@
 
 
 ### * Tela de Quiz:
-<p>Exibe uma história em formato de texto. Após a leitura ou escuta, o quiz é iniciado com perguntas de múltipla escolha sobre o tema apresentado.</p> 
+<p>Exibe uma história em formato de texto. Após a leitura, o quiz é iniciado com perguntas de múltipla escolha sobre o tema apresentado.</p> 
 
 ***
 
