@@ -7,8 +7,15 @@
 
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/149120307/8c298908-2059-4871-9e19-39e704e9e043)
 
+<h4>Parâmetros</h4>
+<p>Scaffold: backgroundColor e body</p>
+<p>TextButton: Style e OnPressed</p>
+<p>Image: height e caminho</p>
+<p>Row: children</p>
+<p>Container maior: color, margin e child</p>
+<p>Container menor: margin, height e child</p>
 
-
+***
 ### - Tela de Quiz:
 <p>Exibe uma história em formato de texto. Após a leitura, o quiz é iniciado com perguntas de múltipla escolha sobre o tema apresentado.</p> 
 
