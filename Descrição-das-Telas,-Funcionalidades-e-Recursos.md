@@ -1,6 +1,6 @@
 
 
-### - Tela Inicial:
+### Tela Inicial
 <p>Introdução ao aplicativo e opções para iniciar um novo quiz ou acessar o acervo.</p>
 
 ***
@@ -16,7 +16,7 @@
 <p>Container menor: margin, height e child</p>
 
 ***
-### - Tela de Quiz:
+### Tela de Quiz
 <p>Exibe uma história em formato de texto. Após a leitura, o quiz é iniciado com perguntas de múltipla escolha sobre o tema apresentado.</p> 
 
 ***
@@ -38,7 +38,7 @@
 
 ***
 
-### - Tela de Resultados: 
+### Tela de Resultados
 <p>Mostra o desempenho do usuário no quiz, oferecendo a opção de iniciar um novo quiz, ir para a página de acervo ,ou voltar a tela inicial.</p>
 
 ***
@@ -56,7 +56,7 @@
 <p>Container menor: margin, height, width e child</p>
 
 ***
-### - Tela do Acervo: 
+### Tela do Acervo
 <p>Histórico de quizzes realizados, permitindo que o usuário refaça quizzes anteriores ou reveja histórias e perguntas.</p>
 
 ***
