@@ -18,7 +18,7 @@
 
 
 ### - Tela de Resultados: 
-<p>Mostra o desempenho do usuário no quiz, oferecendo a opção de reiniciar o quiz.</p>
+<p>Mostra o desempenho do usuário no quiz, oferecendo a opção de iniciar um novo quiz, ir para a página de acervo ,ou voltar a tela inicial.</p>
 
 ***
 
