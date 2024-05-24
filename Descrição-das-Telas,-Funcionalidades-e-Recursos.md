@@ -7,13 +7,18 @@
 
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/149120307/8c298908-2059-4871-9e19-39e704e9e043)
 
-#### - Parâmetros
+#### - Parâmetros da tela inicial
 <p>Scaffold: backgroundColor e body</p>
+<p>Stack: children</p>
+<p>Column: children</p>
 <p>TextButton: Style e OnPressed</p>
 <p>Image: height e caminho</p>
 <p>Row: children</p>
+<p>Text: Texto e Style</p>
+<p>CheckBox: fillColor e OnChanged</p>
+<p>ScrollBar: child</p>
 <p>Container maior: color, margin e child</p>
-<p>Container menor: margin, height e child</p>
+<p>Contêineres menores: margin, height e child</p>
 
 ***
 ### - Tela de Quiz:
@@ -22,6 +27,14 @@
 ***
 
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/149120307/63b3c02f-a20b-46de-8bf8-ab1c2190c1a0)
+
+#### - Parâmetros da tela de Quiz
+<p>Scaffold: backgroundColor e body</p>
+<p>TextButton: Style e OnPressed</p>
+<p>Image: height e caminho</p>
+<p>Row: children</p>
+<p>Container maior: color, margin e child</p>
+<p>Container menor: margin, height e child</p>
 
 
 ### - Tela de Resultados: 
