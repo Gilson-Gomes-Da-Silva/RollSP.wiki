@@ -12,6 +12,8 @@ De acordo com dados do Pisa (Programa Internacional de Avaliação de Estudantes
 O hábito da leitura é fundamental para os estudantes que enfrentam esse desafio. A leitura regular de textos longos e complexos ajuda a evitar o cansaço durante a prova e a diversificação dos conteúdos lidos – incluindo matérias e artigos de jornais, além de livros sobre diversos assuntos – aumenta o repertório e conhecimento dos alunos. A professora Camila Moura, do Colégio Magister e Poliedro, na matéria: “Interpretação de texto: um dos maiores problemas de estudantes brasileiros” - CNN, destaca a importância de interpretar memes e outros conteúdos do cotidiano, que frequentemente aparecem no Enem, sugerindo que os estudantes dediquem tempo para interpretar essas formas de texto mais profundamente.
 </p>
 
+***
+
 ### Relação com o aplicativo
 
 <p>
@@ -22,5 +24,14 @@ Dado o exposto, o aplicativo RollSP foi desenvolvido para atender essa necessida
 Ao estimular a leitura regular e diversificada através de histórias e quizzes, o aplicativo promove um hábito de leitura contínuo e melhora a capacidade dos alunos de interpretar diferentes tipos de textos. Dessa forma, RollSP se torna uma ferramenta eficaz para preparar os estudantes não apenas para exames acadêmicos, mas também para uma compreensão mais profunda e crítica da leitura em geral, essencial para o sucesso pessoal e profissional.
 </p>
 
+*** 
 
+### Referências
+
+MAIA, Rodrigo, Interpretação de texto: um dos maiores problemas de estudantes brasileiros, CNN - Brasil, 2018. Disponível em: <https://www.cnnbrasil.com.br/nacional/interpretacao-de-texto-um-dos-maiores-problemas-de-estudantes-brasileiros/>. Acesso em: 16 de maio de 2024.
+
+GUERRA, Pamela Martins, As dificuldades na leitura e interpretação de texto, Brasil Escola - UOL, 201.7 Disponível em: <https://meuartigo.brasilescola.uol.com.br/portugues/as-dificuldades-na-leitura-interpretacao-texto.htm>. Acesso em: 16 de maio de 2024.
+
+
+SOUZA, José Clécio Silva de. Ensino de História: uma reflexão sobre materiais e métodos de ensino. Revista Educação Pública, v. 20, nº 37, 2020. Disponível em: <https://educacaopublica.cecierj.edu.br/artigos/20/37/joseph-ensino-de-historia-uma-reflexao-sobre-materiais-e-metodos-de-ensino>. Acesso em: 16 de maio de 2024.
 
