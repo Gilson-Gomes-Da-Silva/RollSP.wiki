@@ -9,7 +9,7 @@
 
 
 
-### * Tela de Quiz:
+### - Tela de Quiz:
 <p>Exibe uma história em formato de texto. Após a leitura, o quiz é iniciado com perguntas de múltipla escolha sobre o tema apresentado.</p> 
 
 ***
@@ -17,15 +17,14 @@
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/149120307/63b3c02f-a20b-46de-8bf8-ab1c2190c1a0)
 
 
-### * Tela de Resultados: 
+### - Tela de Resultados: 
 <p>Mostra o desempenho do usuário no quiz, oferecendo a opção de reiniciar o quiz.</p>
 
 ***
 
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/149120307/6e0d538c-34fb-44ce-93f2-5d7afda31e1d)
 
-
-### * Tela do Acervo: 
+### - Tela do Acervo: 
 <p>Histórico de quizzes realizados, permitindo que o usuário refaça quizzes anteriores ou reveja histórias e perguntas.</p>
 
 ***
