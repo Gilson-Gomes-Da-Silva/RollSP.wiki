@@ -1,4 +1,4 @@
-# Descrição das Telas, Funcionalidades e Recursos
+
 
 ### * Tela Inicial:
 <p>Introdução ao aplicativo e opções para iniciar um novo quiz ou acessar o acervo.</p>
