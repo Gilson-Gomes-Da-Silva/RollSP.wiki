@@ -39,7 +39,7 @@
 ***
 
 ### - Tela de Resultados: 
-<p>Mostra o desempenho do usuário no quiz, oferecendo a opção de iniciar um novo quiz, ir para a página de acervo ,ou voltar a tela inicial.</p>
+<p>Mostra o desempenho do usuário no quiz, oferecendo a opção de iniciar um novo quiz, ir para a página de acervo ou voltar a tela inicial.</p>
 
 ***
 
@@ -56,7 +56,7 @@
 
 ***
 ### - Tela do Acervo: 
-<p>Histórico de quizzes realizados, permitindo que o usuário refaça quizzes anteriores ou reveja histórias e perguntas.</p>
+<p>Histórico de quizzes realizados, permitindo que o usuário refaça quizzes anteriores ou volte para a tela inicial.</p>
 
 ***
 
