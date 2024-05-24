@@ -39,12 +39,13 @@
 ***
 
 ### - Tela de Resultados: 
-<p>Mostra o desempenho do usuário no quiz, oferecendo a opção de iniciar um novo quiz, ir para a página de acervo ou voltar a tela inicial.</p>
+<p>Mostra o desempenho do usuário no quiz, oferecendo a opção de iniciar um novo quiz, ir para a página de acervo ,ou voltar a tela inicial.</p>
 
 ***
 
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/149120307/6e0d538c-34fb-44ce-93f2-5d7afda31e1d)
 
+#### - Parâmetros da tela de Resultados
 <p>Scaffold: backgroundColor e body</p>
 <p>Stack: children</p>
 <p>Column: children</p>
@@ -56,14 +57,21 @@
 
 ***
 ### - Tela do Acervo: 
-<p>Histórico de quizzes realizados, permitindo que o usuário refaça quizzes anteriores ou volte para a tela inicial.</p>
+<p>Histórico de quizzes realizados, permitindo que o usuário refaça quizzes anteriores ou reveja histórias e perguntas.</p>
 
 ***
 
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/149120307/f47dbd28-1943-4368-be1e-ada2422b740a)
 
-
-
-
-
-
+#### - Parâmetros da tela do Acervo
+<p>Scaffold: backgroundColor e body</p>
+<p>Stack: children</p>
+<p>Column: children</p>
+<p>TextButton: Style e OnPressed</p>
+<p>Image Maior: height e caminho</p>
+<p>Image Menor: width e caminho</p>
+<p>Divider: sem parâmetros</p>
+<p>Text: Texto e Style</p>
+<p>ScrollBar: child</p>
+<p>Container maior: color, margin e child</p>
+<p>Contêineres menores: margin, height, width e child</p>
