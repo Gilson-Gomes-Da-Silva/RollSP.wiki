@@ -33,4 +33,18 @@ E, por fim, adicionamos o próximo botão de navegação, desta vez direcionando
 <br>
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/31e881a4-57f9-4294-a016-c50249f73789)
 
+## Quiz.Dart
+
+Iniciamos a tela de quiz importando as dependências necessárias:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/3f574293-dd70-414c-9013-00ca2cb8e7ba)
+
+<br>
+
+Definimos como stateful o método "Quiz":
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/e5f65594-e325-4041-a9f2-a6e50a8698d2)
+
+<br>
+
 
