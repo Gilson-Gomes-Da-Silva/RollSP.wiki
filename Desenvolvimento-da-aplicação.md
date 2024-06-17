@@ -12,7 +12,8 @@ Definimos a build da nossa página como stateful:
 
 <br>
 
-Definimos a estrutura básica da página, utilizando o Scaffold, e após isso, utilizamos o "Stack", para que os elementos da página se sobreponham:
+Definimos a estrutura básica da página, utilizando o Scaffold, e após isso, utilizamos o "Stack", para que os elementos da página se sobreponham - já definindo a cor do "fundo absoluto" da página:
+<br>
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/f52cbf3d-56d8-4f4f-babd-14f284b24a3b)
 
 <br>
@@ -127,7 +128,82 @@ E então, as possíveis respostas em si:
 
 <br>
 
-Por fim, é incrementado um container que encapsula um botão que verifica se há mais questões, em caso positivo, ele passa para a próxima questão, em caso negativo, ele passa para a página de resultado.
+Por fim, é incrementado um container que encapsula um botão que verifica se há mais questões, em caso positivo, ele passa para a próxima questão, em caso negativo, ele passa para a página de resultado:
 <br>
 ![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/1086cd1a-be19-4bcc-bc58-f985d38743a2)
+
+## Result.Dart
+
+Inicialmente, importamos todas as dependências necessárias:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/dfe1f879-85e2-42bb-a5ad-4641338d01c4)
+
+<br>
+
+Após, definimos as variáveis necessárias para a página:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/9b2a45e8-0f44-49d0-93bf-5235092b6a97)
+
+<br>
+
+Definimos a página como Stateful:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/35ffafe9-e66e-4b7d-9c1c-cf2c6026c047)
+
+<br>
+
+Definimos a estrutura básica da página - já definindo sua cor de fundo - e utilizamos o "Stack", para que os elementos da página se sobreponham:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/1004fe0a-f2e6-4479-8f88-f9b5c60f2052)
+
+<br>
+
+Aplicamos um container com a capa de fundo da página:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/0e4bab84-7b5b-412f-b27a-821fad07febf)
+
+<br>
+Definimos o container principal da página que alinhará seus elementos por uma coluna:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/8af0cfb1-6bec-4033-b4be-50d3a4e7552d)
+
+<br>
+É definido então um elemento de texto centralizado para o container:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/eeceeab2-f376-4e47-be25-38101819edd5)
+
+<br>
+
+É inserido um container com o resultado de acertos comparado ao número total de questões do quiz:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/f2d64d3b-b601-4354-b461-88d7b6aad4f1)
+
+<br>
+
+É inserido três elementos a tela - Sendo roll, o nome do quiz feito; Acertos, a quantidade de acertos e Erros, a quantidade de erros realizados:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/d2077adb-48a7-49f3-b9c3-f749dc2c6cfe)
+
+<br>
+
+É implementado um botão para que seja iniciado um novo Roll:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/fc29f1ed-5f8d-4eeb-9fd6-93e6a77cc2ff)
+
+<br>
+
+É implementado um botão para que seja feito um redirecionamento para o Menu:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/66b742d7-a959-4ac6-bd6a-e84817e55460)
+
+<br>
+
+E por fim, é implementado um botão para que seja feito um redirecionamento para o Acervo:
+<br>
+![image](https://github.com/Gilson-Gomes-Da-Silva/RollSP/assets/131817001/8f41c940-c49a-4830-86b4-15b9bd367c00)
+
+## Acervo.Dart
+
+
+
 
